@@ -2,7 +2,7 @@
 
 I'm a data scientist in NYC. Previously at Booz Allen Hamilton and Abl, where I worked on everything from NLP models to understanding how school scheduling decisions affect student outcomes. I especially enjoy experimentation, causal inference, and the process of figuring out whether something actually works (and for whom).
 
-R is my first love, though I spend plenty of time with SQL, Python, and, more recently, AI coding agents.
+R is my first love, though I also use SQL, Python, and, more recently, AI coding agents.
 
 ### What I work with
 
@@ -21,7 +21,7 @@ It's my personal sandbox for exploring behavioral data, product design, and what
 
 ### What I'm exploring
 
-- Human-centered applications of AI
-- Agentic development workflows and continuous evaluation
-- Reliable and equitable data-driven decision-making
-- Turning everyday behavioral data into meaningful insights
+- Building personal tools with AI coding agents - and what it takes to trust what they build
+- Bringing agentic workflows into day-to-day data science work
+- What my own habit and mood data says about me (Ritual is my test case)
+- Education - I'd love to work in that space again someday
